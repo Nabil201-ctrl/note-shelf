@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note Shelf</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Note Shelf</h1>
+    <input type="search" id="search" placeholder="Search notes...">
+  </header>
+
+  <main>
+    <section class="sidebar">
+      <button id="new-btn">New Note</button>
+      <ul id="note-list"></ul>
+    </section>
+
+    <section class="editor">
+      <input type="text" id="title" placeholder="Title">
+      <input type="text" id="tags" placeholder="Tags (comma separated)">
+      <textarea id="body" placeholder="Write your note..."></textarea>
+      <div class="actions">
+        <button id="save-btn">Save</button>
+        <button id="delete-btn" class="danger">Delete</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
